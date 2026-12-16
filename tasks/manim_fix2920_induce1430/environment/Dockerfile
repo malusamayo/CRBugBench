@@ -1,4 +1,5 @@
-FROM docker.io/malusamayo/swe-review-repo-manim:v1
+# Base image (repository history) omitted for anonymous review; released upon publication.
+# FROM <anonymized>/swe-review-repo-manim:v1
 
 # Agent and judge CLIs from their official releases, installed ahead of the
 # task's own layers so every task of a repository shares this layer.
@@ -12,7 +13,7 @@ ENV PATH="/opt/codex/bin:${PATH}"
 
 WORKDIR /app/manim
 
-# The repo image (docker.io/malusamayo/swe-review-repo-manim:v1) ships a full clone at /app/manim. Pin it to the
+# The repo image (<anonymized>/swe-review-repo-manim:v1) ships a full clone at /app/manim. Pin it to the
 # inducing PR's base commit (1f0c4a4c8ade693ed0c0ec65edfa57546d430e04): history up to that commit is kept (so
 # `git blame` / `git log` work), but every ref is deleted and a single fresh
 # `main` is created at the base commit, so the fix and all later commits become

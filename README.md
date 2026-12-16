@@ -10,7 +10,7 @@ review caught a known defect the agent never sees.
 
 Docker, [Harbor](https://github.com/harbor-framework/harbor) (`uv tool install harbor`),
 and Python 3. Each task builds its own environment from `environment/Dockerfile`:
-a published repository image (`docker.io/malusamayo/swe-review-repo-<repository>:v1`, the
+a published repository image (`<anonymized>/swe-review-repo-<repository>:v1`, omitted for anonymous review; the
 repository's git history) plus the Copilot and Codex CLIs. Nothing else needs to
 be set up.
 

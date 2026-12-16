@@ -1,4 +1,5 @@
-FROM docker.io/malusamayo/swe-review-repo-uv:v1
+# Base image (repository history) omitted for anonymous review; released upon publication.
+# FROM <anonymized>/swe-review-repo-uv:v1
 
 # Agent and judge CLIs from their official releases, installed ahead of the
 # task's own layers so every task of a repository shares this layer.
@@ -12,7 +13,7 @@ ENV PATH="/opt/codex/bin:${PATH}"
 
 WORKDIR /app/uv
 
-# The repo image (docker.io/malusamayo/swe-review-repo-uv:v1) ships a full clone at /app/uv. Pin it to the
+# The repo image (<anonymized>/swe-review-repo-uv:v1) ships a full clone at /app/uv. Pin it to the
 # inducing PR's base commit (f6f9179a5a605e923bc25de60e4fc036f8d8bc0e): history up to that commit is kept (so
 # `git blame` / `git log` work), but every ref is deleted and a single fresh
 # `main` is created at the base commit, so the fix and all later commits become

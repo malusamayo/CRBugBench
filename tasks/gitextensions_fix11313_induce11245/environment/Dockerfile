@@ -1,4 +1,5 @@
-FROM docker.io/malusamayo/swe-review-repo-gitextensions:v1
+# Base image (repository history) omitted for anonymous review; released upon publication.
+# FROM <anonymized>/swe-review-repo-gitextensions:v1
 
 # Agent and judge CLIs from their official releases, installed ahead of the
 # task's own layers so every task of a repository shares this layer.
@@ -12,7 +13,7 @@ ENV PATH="/opt/codex/bin:${PATH}"
 
 WORKDIR /app/gitextensions
 
-# The repo image (docker.io/malusamayo/swe-review-repo-gitextensions:v1) ships a full clone at /app/gitextensions. Pin it to the
+# The repo image (<anonymized>/swe-review-repo-gitextensions:v1) ships a full clone at /app/gitextensions. Pin it to the
 # inducing PR's base commit (e558ca1a40b4a3cda8c6445eebcf3c500ab63bb7): history up to that commit is kept (so
 # `git blame` / `git log` work), but every ref is deleted and a single fresh
 # `main` is created at the base commit, so the fix and all later commits become

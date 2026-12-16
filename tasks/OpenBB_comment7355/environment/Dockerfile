@@ -1,4 +1,5 @@
-FROM docker.io/malusamayo/swe-review-repo-openbb:v1
+# Base image (repository history) omitted for anonymous review; released upon publication.
+# FROM <anonymized>/swe-review-repo-openbb:v1
 
 # Agent and judge CLIs from their official releases, installed ahead of the
 # task's own layers so every task of a repository shares this layer.

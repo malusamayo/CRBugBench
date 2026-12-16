@@ -1,4 +1,5 @@
-FROM docker.io/malusamayo/swe-review-repo-osu:v1
+# Base image (repository history) omitted for anonymous review; released upon publication.
+# FROM <anonymized>/swe-review-repo-osu:v1
 
 # Agent and judge CLIs from their official releases, installed ahead of the
 # task's own layers so every task of a repository shares this layer.
@@ -12,7 +13,7 @@ ENV PATH="/opt/codex/bin:${PATH}"
 
 WORKDIR /app/osu
 
-# The repo image (docker.io/malusamayo/swe-review-repo-osu:v1) ships a full clone at /app/osu. Pin it to the
+# The repo image (<anonymized>/swe-review-repo-osu:v1) ships a full clone at /app/osu. Pin it to the
 # inducing PR's base commit (d8795273294c50a31f3927144f0e8c2520173baa): history up to that commit is kept (so
 # `git blame` / `git log` work), but every ref is deleted and a single fresh
 # `main` is created at the base commit, so the fix and all later commits become

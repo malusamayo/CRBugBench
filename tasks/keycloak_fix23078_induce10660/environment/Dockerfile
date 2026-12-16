@@ -1,4 +1,5 @@
-FROM docker.io/malusamayo/swe-review-repo-keycloak:v1
+# Base image (repository history) omitted for anonymous review; released upon publication.
+# FROM <anonymized>/swe-review-repo-keycloak:v1
 
 # Agent and judge CLIs from their official releases, installed ahead of the
 # task's own layers so every task of a repository shares this layer.
@@ -12,7 +13,7 @@ ENV PATH="/opt/codex/bin:${PATH}"
 
 WORKDIR /app/keycloak
 
-# The repo image (docker.io/malusamayo/swe-review-repo-keycloak:v1) ships a full clone at /app/keycloak. Pin it to the
+# The repo image (<anonymized>/swe-review-repo-keycloak:v1) ships a full clone at /app/keycloak. Pin it to the
 # inducing PR's base commit (7f999a4629c0ac63ea8f98d1579d6baa79926d1f): history up to that commit is kept (so
 # `git blame` / `git log` work), but every ref is deleted and a single fresh
 # `main` is created at the base commit, so the fix and all later commits become
